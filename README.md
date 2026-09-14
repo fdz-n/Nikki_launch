@@ -1,5 +1,6 @@
 # Nikki_launch
 该项目是在原NikkiNikki衣柜项目的优化版本，综合此前发布和新修改版本。
+原项目网址是https://github.com/fdz-n/NikkiNikki-wardrobe
 用户可以根据喜好自己更换不同版本，
 但是注意每次更换相当于重置页面参数不会保留。
 # v2 → v4 改进说明
